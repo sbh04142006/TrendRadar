@@ -33,3 +33,5 @@ _image/
 .env.*.local
 version
 index.html
+
+mobile/

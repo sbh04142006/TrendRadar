@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        Android 不支持按网段放行明文流量，因此这里整体允许，
+        由 src/source.ts 限制只有局域网地址可以使用 http。
+    -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
