@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' capacitor:; script-src 'self' capacitor:; style-src 'self' capacitor: 'unsafe-inline'; img-src 'self' capacitor: data: blob: https:; connect-src 'self' capacitor:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>TrendRadar</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-text">
+        <h1>TrendRadar</h1>
+        <p id="status" role="status">正在启动…</p>
+      </div>
+      <button id="refresh" class="icon-btn" type="button" aria-label="刷新">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7" /></svg>
+      </button>
+      <button id="share" class="icon-btn" type="button" aria-label="分享为图片">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v8h14v-8" /></svg>
+      </button>
+      <button id="settings" class="icon-btn" type="button" aria-label="设置">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10m4 0h2M4 17h2m4 0h10" /><circle cx="16" cy="7" r="2" /><circle cx="8" cy="17" r="2" /></svg>
+      </button>
+    </header>
+
+    <main>
+      <iframe id="report" title="热点报告" hidden></iframe>
+
+      <form id="setup" class="setup" hidden novalidate>
+        <h2>连接你的热点报告</h2>
+        <p>填写 TrendRadar 生成的报告网址，App 会保存最近一次内容，断网也能看。</p>
+        <label for="url">报告网址</label>
+        <input
+          id="url"
+          type="url"
+          inputmode="url"
+          autocomplete="off"
+          autocapitalize="none"
+          spellcheck="false"
+          placeholder="https://用户名.github.io/TrendRadar/"
+        />
+        <p id="setup-error" class="error" role="alert"></p>
+        <button id="save" class="primary" type="submit">保存并打开</button>
+        <button id="sample" class="secondary" type="button">先看示例报告</button>
+        <button id="cancel" class="secondary" type="button">取消</button>
+        <p class="hint">
+          局域网内的 Docker 部署可填写 http://192.168.x.x:8080/，手机需连接同一网络。公网地址必须使用 https。
+        </p>
+      </form>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

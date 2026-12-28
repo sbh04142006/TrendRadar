@@ -851,6 +851,10 @@ One-click GitHub Fork to use, no programming required.
 
 **💡 Tip:** Want a **real-time updated** web version? After forking, go to your repo Settings → Pages and enable GitHub Pages. [Preview Effect](https://sansan0.github.io/TrendRadar/).
 
+### **Mobile App (iOS / Android)**
+
+A Capacitor app that wraps your hot-topic report, with offline reading and image sharing. See [mobile/README.md](mobile/README.md) (Chinese) for build and usage.
+
 ### **Reduce APP Dependencies**
 
 Transform from "algorithm recommendation captivity" to "actively getting the information you want"
