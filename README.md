@@ -885,6 +885,10 @@ GitHub 一键 Fork 即可使用，无需编程基础。
 
 **💡 提示：** 想要**实时更新**的网页版？fork 后，进入你的仓库 Settings → Pages，启用 GitHub Pages。[效果预览](https://sansan0.github.io/TrendRadar/)。
 
+### **移动端 App（iOS / Android）**
+
+用 Capacitor 把热点报告装进原生 App，支持离线阅读和分享长图。构建与使用见 [mobile/README.md](mobile/README.md)。
+
 ### **减少 APP 依赖**
 
 从"被算法推荐绑架"变成"主动获取自己想要的信息"
